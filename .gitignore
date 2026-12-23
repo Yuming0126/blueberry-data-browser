@@ -1,0 +1,16 @@
+# ---- secrets / credentials: NEVER commit ----
+.auth/
+.secrets/
+.streamlit/secrets.toml
+*.json
+*service_account*
+authorized_user.json
+credentials.json
+# ---- data / caches ----
+db/
+*.db
+__pycache__/
+*.pyc
+.Rhistory
+.DS_Store
+._*
